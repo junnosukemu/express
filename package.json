@@ -1,0 +1,21 @@
+{
+  "name": "web-programming-report-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "第15回レポート用のExpress・MongoDBバックエンド",
+  "main": "server.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "mongodb": "^6.17.0"
+  }
+}
